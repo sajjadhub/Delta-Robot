@@ -1,0 +1,10 @@
+# gitignore for typical 3D printing / firmware files
+__pycache__/
+*.pyc
+*.stl
+*.step
+*.suo
+*.user
+*.bak
+.DS_Store
+.vscode/

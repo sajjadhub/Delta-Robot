@@ -1,0 +1,8 @@
+الملفات الهندسية الفعلية (STEP/STL) لم تُرفع هنا — ضع الملفات المنتجة من Fusion360 أو FreeCAD في هذا المجلد.
+
+أسماء مقترحة للملفات:
+- carriage.step
+- effector.step
+- top_mount.step
+- carriage.stl
+

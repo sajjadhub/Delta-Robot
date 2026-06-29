@@ -1,0 +1,12 @@
+Part,Quantity,ApproxPriceUSD,Notes
+3 x NEMA17 stepper,3,45,1.2-2A steppers
+TMC2209 drivers or board,3,40,TMC2209 for quieter operation
+SKR v1.4 or Duet WiFi,1,70,Duet pricier but with web control
+MGN12 linear rails or 8mm rods,3,60,MGN12 recommended for rigidity
+GT2 belt and pulleys set,1,15,belts + 20T pulleys
+Aluminum 2020 extrusions & brackets,1,40,frame material
+Power supply 12V/24V,1,40,6A+ recommended
+Servo for gripper,1,10,small servo for end-effector
+Printed parts (PLA/ABS),var,30,carriages, effector, mounts
+Endstops / sensors,3,6,mechanical or optical
+Misc (screws, nuts, wires),,20,
